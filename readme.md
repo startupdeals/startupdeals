@@ -98,6 +98,7 @@ A directory of high quality startup deals, with terms, conditions and source
 | [ConvertKit](https://startup.deals/) | One month free | $29 one-time to access all Startup Deals discounts |
 | [CrazyEgg](https://startup.deals/) | 3 Months Free | $29 one-time to access all Startup Deals discounts |
 | [CrazyEgg](https://www.userlike.com/en/blog/startup-deals) | Free account for life | Free |
+| [Creditable](https://creditable.vc/apply) | Funded $200/month AI plan, private builder network and help applying for startup credits | Free to apply worldwide. Benefits require selection and a separate signed agreement for 7% equity. Providers decide credit eligibility. No cash award. |
 | [Crisp](https://startup.deals/) | Lifetime 30% off + 1 Month free on unlimited plan. | $29 one-time to access all Startup Deals discounts |
 | [Croissant](https://startup.deals/) | $20 off first month | $29 one-time to access all Startup Deals discounts |
 | [Crowdfire](https://www.joinsecret.com/offers) | 50% off on Premium plan lifetime deal | First deal free, then 99€/year or invite friends |
