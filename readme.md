@@ -368,6 +368,7 @@ A directory of high quality startup deals, with terms, conditions and source
 | [Survicate](https://startup.deals/) | 50% off for 3 months | $29 one-time to access all Startup Deals discounts |
 | [SwipeSum](https://startup.deals/) | 1 Year FREE paid services | $29 one-time to access all Startup Deals discounts |
 | [Swoogo](https://startup.deals/) | Free Reporting User with Subscription | $29 one-time to access all Startup Deals discounts |
+| [Taskade](https://www.taskade.com/pricing) | 30% off the first year of a yearly plan with code CYBER (through December 31, 2026) | New subscribers only; yearly Starter, Pro, Business or Max plan; public offer, not only for startups |
 | [Teamleader](https://startup.deals/) | 6 months Free - EU only | $29 one-time to access all Startup Deals discounts |
 | [TeamRio](https://startup.deals/) | 10% off of your first project on your web & mobile app development. | $29 one-time to access all Startup Deals discounts |
 | [TermsFeed](https://startup.deals/) | 50% off | $29 one-time to access all Startup Deals discounts |
