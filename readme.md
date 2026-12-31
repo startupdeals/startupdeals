@@ -397,6 +397,7 @@ A directory of high quality startup deals, with terms, conditions and source
 | [Vidyard](https://www.producthunt.com/founder-club) | Up to 50% off | $720/year for all Product Hunt deals |
 | [Viral Loops](https://www.producthunt.com/founder-club) | 50% off for a year | $720/year for all Product Hunt deals |
 | [Vyte](https://startup.deals/) | 3 months free | $29 one-time to access all Startup Deals discounts |
+| [WareRushAI](https://warerushai.com/vs/baselinker) | Free starter tier with 0% GMV commission for scaling e-commerce startups (inventory sync, multi-marketplace ERP & shipping) | Free |
 | [We Work Remotely](https://startup.deals/) | Hire Remote! Get 10% off a job listing | $29 one-time to access all Startup Deals discounts |
 | [Weblium](https://startup.deals/) | 15% OFF for Weblium PRO annual subscription | $29 one-time to access all Startup Deals discounts |
 | [Weebly](https://startup.deals/) | 25% off | $29 one-time to access all Startup Deals discounts |
